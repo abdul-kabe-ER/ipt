@@ -1,0 +1,38 @@
+body{
+    font-family: 'Poppins', sans-serif;
+    padding: 50px;
+}
+
+button{
+    background-color: #73ff00ff;
+    color: white;
+    padding: 10px 20px ;
+    border-radius: 6px;
+    border: none;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.3s ease;
+}
+button:hover{
+    background-color: #0160c5;
+    transform: translateY(-2px);
+}
+button:active{
+    background-color: #0160c5;
+    transform: translateY(0px);
+}
+input[type=checkbox],input[type=radio]{
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+input[type=checkbox]:hover,input[type=radio]:hover{
+    box-shadow: 0 0 30px #007bff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+}
+
+input[type=checkbox]:active,input[type=radio]:active{
+    transform: scale(1.1);
+}
